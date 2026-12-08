@@ -20,7 +20,7 @@
 по контрагентам, личный кабинет по ИНН (поставщик и покупатель) и генератор постов
 с публикацией в Telegram.
 
-- Код: [github.com/sdarabota-cloud/intensive](https://github.com/sdarabota-cloud/intensive)
+- Код: [github.com/grinch-lab/intensive](https://github.com/grinch-lab/intensive)
 - Демо: [intensive-rvxp.onrender.com](https://intensive-rvxp.onrender.com)
 - Стек: Python, Flask, Jinja2, HTML/CSS/JS, ProxyAPI, Tavily, Telegram Bot API
 
