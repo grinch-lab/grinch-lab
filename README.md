@@ -62,4 +62,4 @@ AI-дайджест по контрагентам, личный кабинет �
 
 ## Контакты
 
-- Email: sdarabota@gmail.com
+- Email: sdarabota@yandex.ru
