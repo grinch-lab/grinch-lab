@@ -24,7 +24,7 @@ AI-дайджест по контрагентам, личный кабинет �
 
 `Python` `Flask` `Jinja2` `HTML/CSS/JS` `ProxyAPI` `Tavily` `Telegram Bot API`
 
-[Код](https://github.com/grinch-lab/intensive) · [Демо](https://intensive-rvxp.onrender.com)
+[Код](https://github.com/grinch-lab/web-lid) · [Демо](https://intensive-rvxp.onrender.com)
 
 ### 2. Учёт денежных требований — реестр вместо Excel
 
@@ -46,7 +46,7 @@ AI-дайджест по контрагентам, личный кабинет �
 
 `HTML` `JavaScript` `JSON-схема` `localStorage`
 
-Закрытый репозиторий: `credit-report-template` — доступ по запросу.
+Закрытый репозиторий: `credit-report` — доступ по запросу.
 
 ---
 
