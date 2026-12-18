@@ -48,6 +48,12 @@ AI-дайджест по контрагентам, личный кабинет �
 
 Закрытый репозиторий: `credit-report` — доступ по запросу.
 
+<!-- PROJECTS:START -->
+## Ещё проекты на GitHub
+
+- **[agent-keep-awake](https://github.com/grinch-lab/agent-keep-awake)** — Keep Windows awake only while your OpenCode or Claude Code agent is actually working (PowerToys Awake backend) `JavaScript` `ai-agents` `claude-code` `keep-awake` `opencode` `powertoys` `productivity`
+<!-- PROJECTS:END -->
+
 ---
 
 ## Чем могу быть полезен
