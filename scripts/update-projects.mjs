@@ -57,13 +57,17 @@ const lines = unlisted.map((repo) => {
   return `- **[${repo.name}](${repo.html_url})** — ${description}${suffix}`;
 });
 
-const block = [
-  START,
-  "## Ещё проекты на GitHub",
-  "",
-  lines.length ? lines.join("\n") : "_Все публичные репозитории уже описаны выше._",
-  END,
-].join("\n");
+const block = lines.length
+  ? [
+      START,
+      "## Ещё проекты на GitHub",
+      "",
+      "_Публичные репозитории, которые ещё не описаны выше вручную. Блок обновляется автоматически из поля Description на GitHub._",
+      "",
+      ...lines,
+      END,
+    ].join("\n")
+  : `${START}\n${END}`;
 
 const nextReadme = blockRegex.test(readme)
   ? readme.replace(blockRegex, block)

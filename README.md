@@ -48,10 +48,18 @@ AI-дайджест по контрагентам, личный кабинет �
 
 Закрытый репозиторий: `credit-report` — доступ по запросу.
 
-<!-- PROJECTS:START -->
-## Ещё проекты на GitHub
+### 4. agent-keep-awake — не даёт ноутбуку уснуть, пока AI-агент работает
 
-- **[agent-keep-awake](https://github.com/grinch-lab/agent-keep-awake)** — Keep Windows awake only while your OpenCode or Claude Code agent is actually working (PowerToys Awake backend) `JavaScript` `ai-agents` `claude-code` `keep-awake` `opencode` `powertoys` `productivity`
+Плагин и служба для Windows: отслеживают, когда OpenCode или Claude Code реально
+выполняют ход, и через PowerToys Awake удерживают систему от сна только на это время.
+Когда агент ждёт следующий промпт, сон снова разрешён; аренда на 2 часа работает как
+предохранитель, если плагин или сторож сломались. Открытый исходный код, MIT.
+
+`JavaScript` `Node.js` `OpenCode` `Claude Code` `PowerToys Awake` `Windows`
+
+[Код](https://github.com/grinch-lab/agent-keep-awake)
+
+<!-- PROJECTS:START -->
 <!-- PROJECTS:END -->
 
 ---
