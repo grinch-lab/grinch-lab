@@ -59,8 +59,7 @@ AI-дайджест по контрагентам, личный кабинет �
 
 [Код](https://github.com/grinch-lab/agent-keep-awake)
 
-<!-- PROJECTS:START -->
-<!-- PROJECTS:END -->
+<!-- PROJECTS:START --><!-- PROJECTS:END -->
 
 ---
 
@@ -70,11 +69,12 @@ AI-дайджест по контрагентам, личный кабинет �
   дебитора, операционные расходы, капитал, маржа на день финансирования.
 - Кредитный анализ и верификация денежных требований, реестры и лимиты.
 - Автоматизация отчётности и рутины: Python, Flask, ИИ-агенты.
+<!-- SERVICES:START --><!-- SERVICES:END -->
 
 ## Стек
 
 `Python` · `Flask` · `SQL` · `HTML/CSS/JavaScript` · `Excel/VBA (легаси)` ·
-`Claude Code` · `ИИ-агенты` · `MCP`
+`Claude Code` · `ИИ-агенты` · `MCP`<!-- STACK:START --><!-- STACK:END -->
 
 ## Контакты
 
